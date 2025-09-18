@@ -1,0 +1,17 @@
+﻿# Java / Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.log
+# Node / React
+node_modules/
+dist/
+build/
+# IDE
+.idea/
+.vscode/
+*.iml
+# OS
+.DS_Store
+Thumbs.db
+# Docker
+*.env
